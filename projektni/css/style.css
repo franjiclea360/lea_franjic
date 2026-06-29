@@ -1,0 +1,92 @@
+@font-face {
+  font-family: "LeaFranjic";
+  src: url("../fontovi/leafranjic.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f6f1ec;
+  color: #222;
+  line-height: 1.6;
+}
+
+.home-page {
+  background:
+    linear-gradient(rgba(255,255,255,0.75), rgba(255,255,255,0.75)),
+    url("../slike/pozadina.jpg") center / cover fixed;
+}
+
+.navigacija {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.navigacija a {
+  text-decoration: none;
+  color: white;
+  background-color: #8b3f4d;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.navigacija a:hover {
+  background-color: #632c36;
+}
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.hero h1 {
+  font-family: "LeaFranjic", Arial, sans-serif;
+  font-size: 64px;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+h2 {
+  color: #632c36;
+}
+
+p {
+  font-size: 18px;
+}
+
+.galerija {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.galerija img,
+.vjezba img {
+  max-width: 300px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.vjezba {
+  margin-bottom: 40px;
+}
+
+video {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 8px;
+}
