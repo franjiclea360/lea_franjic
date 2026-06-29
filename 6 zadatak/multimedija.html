@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <title>Multimedija</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <ul class="navigacija">
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="https://www.youtube.com/" target="_blank">Vanjska web stranica</a></li>
+      <li><a href="dokumenti/moj-dokument.pdf" target="_blank">PDF dokument</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Multimedijski elementi</h1>
+
+    <h2>Moje slike</h2>
+    <div class="galerija">
+      <img src="slike/1.png" alt="Prva slika">
+      <img src="slike/2.png" alt="Druga slika">
+    </div>
+
+    <h2>Moj video</h2>
+    <video controls>
+      <source src="video/horizont.mp4" type="video/mp4">
+    </video>
+
+    <h2>YouTube video</h2>
+    <iframe
+      src="https://www.youtube.com/embed/ZFMBuGiOVM4"
+      title="YouTube video"
+      allowfullscreen>
+    </iframe>
+
+    <h2>Zvuk</h2>
+    <audio controls>
+      <source src="zvuk/audio.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+</body>
+</html>
